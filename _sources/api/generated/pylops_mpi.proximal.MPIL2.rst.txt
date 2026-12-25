@@ -1,0 +1,46 @@
+﻿pylops\_mpi.proximal.MPIL2
+==========================
+
+.. currentmodule:: pylops_mpi.proximal
+
+.. autoclass:: MPIL2
+
+    .. rubric:: Methods
+
+    .. autosummary::
+    
+        ~MPIL2.__init__
+        ~MPIL2.grad
+        ~MPIL2.postcomposition
+        ~MPIL2.precomposition
+        ~MPIL2.prox
+        ~MPIL2.proxdual
+
+
+
+
+
+
+
+
+.. raw:: html
+
+     <div style='clear:both'></div>
+
+
+.. include:: backreferences/pylops_mpi.proximal.MPIL2.examples
+
+.. raw:: html
+
+     <div style='clear:both'></div>
+
+
+
+
+
+
+
+
+
+
+
